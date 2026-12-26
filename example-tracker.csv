@@ -1,0 +1,2 @@
+work_code,criterion_code,checked_date,defect_confirmed,correction_due,closure_date,acceptance_status
+WV-001,scope_A,2027-03-10,yes,2027-03-24,2027-03-20,accepted_after_correction
